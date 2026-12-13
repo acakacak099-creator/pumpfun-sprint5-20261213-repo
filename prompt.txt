@@ -1,0 +1,1 @@
+Build a deterministic paper-trading bot for the make.fun Pump.fun 6h Free Paper Replay bounty: read the kit rules, write a fresh strategy, test it on the dev window with grade-local, and commit locally.
